@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-google-genai
+google-generativeai
+python-dotenv
+streamlit
+apscheduler
+fpdf2
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
